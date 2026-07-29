@@ -1,0 +1,59 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.pkl
+
+# --- Virtual Environments ---
+.venv
+venv/
+ENV/
+env/
+Ollamapython/
+
+# --- Environment Secrets ---
+.env
+*.env.local
+
+# --- Operating System ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- Databases & Persistent Volume Storage ---
+models/
+qdrant_storage/
+memgraph_storage/
+rag_storage/
+postgres_storage/
+n8n_storage/
+ollama_storage/
+
+# --- IDE / Tools ---
+.idea/
+.vscode/
+*.swp
+*.swo
